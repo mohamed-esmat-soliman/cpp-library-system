@@ -1,8 +1,10 @@
 # Library system in C++
 
+> Starter practice project, built with help while learning object-oriented C++. Not original work.
+
 A small command line library: it keeps books and magazines, lets members borrow and return them, and saves everything to a text file.
 
-I wrote it to practise object-oriented C++: abstract classes, inheritance, virtual functions, smart pointers, exceptions and file I/O.
+It was written as a practice project to work through abstract classes, inheritance, virtual functions, smart pointers, exceptions and file I/O.
 
 ## Build and run
 
@@ -35,10 +37,10 @@ g++ -std=c++17 -Wall -Wextra -O2 main.cpp -o library
 
 Titles and names cannot contain `|`, because that is the field separator.
 
-## What I learned
+## Concepts covered
 
 - Why an abstract base class with virtual functions beats one big `struct` with a type field.
 - How `std::unique_ptr` in a `std::vector` keeps different subclasses in one container without leaking.
 - Splitting work into small methods (`lend`, `takeBack`, `describe`) so each rule lives in one place.
-- Writing and parsing my own text format, and what breaks in it.
+- Writing and parsing a small text format, and what breaks in it.
 - Turning errors into exceptions and handling them in one place, so one bad line does not kill the session.
